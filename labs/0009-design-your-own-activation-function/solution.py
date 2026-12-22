@@ -18,6 +18,6 @@ def activation(x):
     '''
     # TODO: Implement your activation function
     
-    result = np.maximum(0,x)  # Replace with your activation
+    result = np.where(x>0,x,0.5*x)  # Replace with your activation
     
     return result
